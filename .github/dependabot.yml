@@ -1,0 +1,18 @@
+version: 2
+updates:
+  - package-ecosystem: bundler
+    directory: "/app"
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 3
+    groups:
+      rails-stack:
+        patterns:
+          - "rails"
+          - "action*"
+          - "active*"
+          - "rack*"
+          - "nokogiri"
+          - "loofah"
+          - "rails-html-sanitizer"
+          - "websocket-*"
